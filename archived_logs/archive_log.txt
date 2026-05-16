@@ -1,0 +1,8 @@
+2026-05-16 05:42:20 - Archived /var/log into logs_archive_20260516_054220.tar.gz
+2026-05-16 05:43:26 - Archived /var/log into logs_archive_20260516_054326.tar.gz
+2026-05-16 05:52:30 - Archived /var/log into logs_archive_20260516_055230.tar.gz
+2026-05-16 05:54:34 - Archived /var/log into logs_archive_20260516_055434.tar.gz
+2026-05-16 05:55:20 - Archived logs into logs_archive_20260516_055520.tar.gz
+2026-05-16 05:56:25 - Archived /var/log into logs_archive_20260516_055625.tar.gz
+2026-05-16 05:58:00 - Archived /var/log into logs_archive_20260516_055800.tar.gz
+2026-05-16 06:01:22 - Archived /var/log into logs_archive_20260516_060122.tar.gz
